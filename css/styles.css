@@ -1,0 +1,75 @@
+:root{--ink:#16130e;--gold:#a8944f;--gold-d:#7d6c33;--blush:#fbe4e0;--rose:#f5c9c6;--paper:#fffaf8;--text:#2b2620;--wa:#1faa59;
+--serif:"Cormorant Garamond",Georgia,serif;--sans:"Jost",system-ui,Arial,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:var(--sans);color:var(--text);background:var(--paper);line-height:1.65;font-size:17px}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+
+header{background:var(--ink);position:sticky;top:0;z-index:20;border-bottom:4px solid var(--gold)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;font-family:var(--serif);font-size:23px;font-weight:600}
+.brand img{width:54px;height:54px}
+nav{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+nav a{color:#efe6cc;text-decoration:none;font-size:16px}
+nav a:hover{color:var(--gold)}
+nav a.nav-wa{background:var(--wa);color:#fff;padding:8px 20px;border-radius:30px;font-weight:500}
+nav a.nav-wa:hover{background:#178a47;color:#fff}
+
+.btn{display:inline-block;padding:13px 26px;text-decoration:none;font-weight:500;border-radius:30px;border:2px solid transparent}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{background:#178a47}
+.btn-line{border-color:var(--gold-d);color:var(--gold-d)}
+.btn-line:hover{background:var(--gold-d);color:#fff}
+
+.hero{padding:64px 0}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(40px,6vw,64px);line-height:1.05;color:var(--ink)}
+.hero p{margin:18px 0 26px;max-width:46ch}
+.hero .btns{display:flex;gap:14px;flex-wrap:wrap}
+.hero img{border:5px solid var(--gold);border-radius:22px;width:100%;max-width:400px;margin:0 auto}
+
+section{padding:68px 0}
+h2{font-family:var(--serif);font-weight:600;font-size:clamp(32px,4vw,44px);color:var(--ink);margin-bottom:10px}
+.lead{max-width:60ch;margin-bottom:28px}
+.alt{background:var(--blush)}
+
+.services{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.services ul{list-style:none;padding:0}
+.services li{padding:12px 0;border-bottom:1px solid var(--rose);font-size:20px}
+.services li:first-child{border-top:1px solid var(--rose)}
+.services img{border:5px solid #fff;border-radius:16px;max-width:420px;margin:0 auto}
+
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.gallery img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:14px;border:3px solid #fff}
+
+.about{display:grid;grid-template-columns:.85fr 1.15fr;gap:44px;align-items:center}
+.about img{border:5px solid var(--gold);border-radius:20px;width:100%}
+.about h3,.card h3{font-family:var(--serif);font-size:26px;color:var(--ink);margin-bottom:6px}
+.about p{margin-bottom:12px}
+
+.card{background:#fff;padding:24px;border-top:4px solid var(--gold);border-radius:6px;max-width:520px}
+table{border-collapse:collapse;width:100%}
+td{padding:7px 0;border-bottom:1px solid var(--blush)}
+td:last-child{text-align:right;font-weight:500}
+
+.contact{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:start}
+.contact h3{font-family:var(--serif);font-size:23px;color:var(--gold-d);margin-top:16px}
+.contact h3:first-of-type{margin-top:0}
+.contact a{color:var(--gold-d);font-weight:500}
+.map{border:4px solid var(--gold);border-radius:16px;overflow:hidden;min-height:340px}
+.map iframe{width:100%;height:340px;border:0;display:block}
+
+footer{background:var(--ink);color:#d9d2bf;text-align:center;padding:32px 0;font-size:15px;border-top:4px solid var(--gold)}
+footer img{width:84px;margin:0 auto 10px}
+
+.float-wa{position:fixed;right:18px;bottom:18px;background:var(--wa);color:#fff;text-decoration:none;padding:13px 22px;border-radius:30px;font-weight:500;box-shadow:0 4px 14px rgba(0,0,0,.3);z-index:30}
+.float-wa:hover{background:#178a47}
+
+@media(max-width:760px){.hero .wrap,.services,.about,.contact{grid-template-columns:1fr}.about img{max-width:360px;margin:0 auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.cert{grid-template-columns:1.1fr .9fr}.cert img{max-width:360px;margin:0 auto}
+@media(max-width:760px){.cert{grid-template-columns:1fr}}
